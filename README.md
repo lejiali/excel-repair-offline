@@ -2,7 +2,7 @@
 
 在电脑本地从受损的 XLS、XLSX 文件中提取可读数据，另存为新的 XLSX 副本。无需安装、注册或上传表格。下载后可断网使用。
 
-> V3.0 工具包待上传。请勿在公开仓库中提交个人文件。
+**[下载 V3.0 离线工具包（ZIP）](https://github.com/lejiali/excel-repair-offline/raw/refs/heads/main/Excel-Repair-V3.zip)** · [使用说明与诊断码](使用说明.txt) · [查看 HTML 源码](Excel修复工具V3.html)
 
 ## 第一次使用
 
@@ -30,3 +30,9 @@
 - 工具在本地浏览器中运行，压缩库已内置。生成的副本**不带密码**，请保存在可信的非同步目录。
 - 此仓库和 Issues 均为公开页面。反馈时只需提供诊断码、浏览器版本和可复现的操作步骤。**请勿上传真实表格、密码、敏感截图或恢复结果。**
 
+
+## 文件校验
+
+`Excel-Repair-V3.zip` 的 SHA-256 校验值为 `d4d00a5c7ecac27e0bd464369e4953a20654b159f8c4be54f11e1625e6cfbfe6`。
+
+工具内置 [pako](https://github.com/nodeca/pako)，许可和版权声明保留在 HTML 源码中。
