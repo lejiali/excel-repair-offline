@@ -1,0 +1,16 @@
+# Keep private inputs and recovered workbooks out of Git
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+*.tsv
+*.et
+*.bak
+*.tmp
+~$*
+*.zip
+!Excel-Repair-V3.zip
+.env*
+.DS_Store
+Thumbs.db
